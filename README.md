@@ -42,6 +42,14 @@ Download `The-Glass-Garden-other-tabletops` from the [latest release](https://gi
 
 On [Patreon](https://www.patreon.com/novascripts) the mirrors turn. One panel previews where the light will go, applies it for everybody and takes it back again. The thorns grow on their own, and the panel waits if somebody stands in their way.
 
+## Video
+
+Recorded in Foundry VTT, with a notebook page, captions, sounds and music added. It shows the member edition. In the free module you draw the light yourself.
+
+**One Mirror Saves Her:** the fast way, and the clever way (1:33)
+
+https://github.com/user-attachments/assets/feca3979-7afc-4221-a17f-3b830a62d2db
+
 ## Use
 
 You may use and change these files for your own games, including showing them to your players and on streams. Please do not resell them or upload them again somewhere else. Details: [Terms.md](Terms.md).
