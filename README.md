@@ -9,7 +9,7 @@ A free map of a greenhouse at night, and a complete puzzle for one evening. A fl
 1. In Foundry, open Add-on Modules and click Install Module.
 2. Paste this manifest URL and click Install:
 
-   `https://github.com/Aneeqkhan29/the-glass-garden-free/releases/latest/download/module.json`
+   `https://github.com/NovaScriptsVTT/the-glass-garden-free/releases/latest/download/module.json`
 3. Open your world and enable **The Glass Garden (Free)** under Manage Modules.
 4. Open the Scenes tab and click **Add The Glass Garden**.
 
@@ -36,7 +36,7 @@ What a player sees:
 
 ## Other tabletops
 
-Download `The-Glass-Garden-other-tabletops` from the [latest release](https://github.com/Aneeqkhan29/the-glass-garden-free/releases/latest). It has the map with and without a grid (3840 × 2816 pixels), the guide and the mirror diagram as PDFs, and a Foundry scene file for setting it up by hand.
+Download `The-Glass-Garden-other-tabletops` from the [latest release](https://github.com/NovaScriptsVTT/the-glass-garden-free/releases/latest). It has the map with and without a grid (3840 × 2816 pixels), the guide and the mirror diagram as PDFs, and a Foundry scene file for setting it up by hand.
 
 ## The member edition
 

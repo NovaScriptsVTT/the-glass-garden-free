@@ -2,11 +2,11 @@
   "id": "the-glass-garden-free",
   "title": "The Glass Garden (Free)",
   "description": "A free greenhouse map with walls and lights, and a complete one-page mirror puzzle. One button in the Scenes tab adds the scene and the guide to your world.",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "authors": [
     {
       "name": "peachnick",
-      "url": "https://github.com/Aneeqkhan29"
+      "url": "https://github.com/NovaScriptsVTT"
     }
   ],
   "compatibility": {
@@ -16,9 +16,9 @@
   "esmodules": [
     "scripts/main.js"
   ],
-  "url": "https://github.com/Aneeqkhan29/the-glass-garden-free",
-  "manifest": "https://github.com/Aneeqkhan29/the-glass-garden-free/releases/latest/download/module.json",
-  "download": "https://github.com/Aneeqkhan29/the-glass-garden-free/releases/download/v0.9.0/the-glass-garden-free-0.9.0.zip",
-  "readme": "https://github.com/Aneeqkhan29/the-glass-garden-free#readme",
-  "bugs": "https://github.com/Aneeqkhan29/the-glass-garden-free/issues"
+  "url": "https://github.com/NovaScriptsVTT/the-glass-garden-free",
+  "manifest": "https://github.com/NovaScriptsVTT/the-glass-garden-free/releases/latest/download/module.json",
+  "download": "https://github.com/NovaScriptsVTT/the-glass-garden-free/releases/download/v0.9.1/the-glass-garden-free-0.9.1.zip",
+  "readme": "https://github.com/NovaScriptsVTT/the-glass-garden-free#readme",
+  "bugs": "https://github.com/NovaScriptsVTT/the-glass-garden-free/issues"
 }
